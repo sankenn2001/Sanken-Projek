@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Karyawan Baru</title>
+<meta name="description" content="Panduan internal うさみみ建設 untuk karyawan baru: jam kerja, peraturan perusahaan, dan budaya kantor.">
+<style>
+  :root {
+    --bg: #f7f6f2;
+    --surface: #ffffff;
+    --text: #1f2328;
+    --muted: #5c636b;
+    --line: #dedbd2;
+    --accent: #b4561f;
+    --accent-soft: #f6e7dc;
+    --empty: #9aa0a6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17191c;
+      --surface: #212428;
+      --text: #e8e6e1;
+      --muted: #a3a8ae;
+      --line: #363a40;
+      --accent: #e8915a;
+      --accent-soft: #3a2a20;
+      --empty: #6f757c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17191c;
+    --surface: #212428;
+    --text: #e8e6e1;
+    --muted: #a3a8ae;
+    --line: #363a40;
+    --accent: #e8915a;
+    --accent-soft: #3a2a20;
+    --empty: #6f757c;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+  header { padding: 48px 0 24px; }
+  .company { color: var(--accent); font-weight: 700; letter-spacing: .04em; margin: 0 0 4px; }
+  h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.25; margin: 0 0 12px; }
+  .lead { color: var(--muted); margin: 0; }
+
+  .photo {
+    border: 2px dashed var(--line);
+    border-radius: 12px;
+    aspect-ratio: 16 / 7;
+    display: grid;
+    place-items: center;
+    color: var(--empty);
+    font-size: 40px;
+    margin: 24px 0 8px;
+  }
+
+  nav.keys { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 8px; }
+  nav.keys a {
+    text-decoration: none;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  nav.keys a:hover { text-decoration: underline; }
+
+  section { padding: 32px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 24px; margin: 0 0 4px; }
+  .jp { color: var(--muted); font-size: 14px; font-weight: 400; margin-left: 6px; }
+  h3 { font-size: 18px; margin: 24px 0 8px; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 16px;
+  }
+
+  .times { list-style: none; margin: 0; padding: 0; }
+  .times li {
+    display: flex; gap: 16px; align-items: baseline;
+    padding: 10px 0; border-bottom: 1px solid var(--line);
+  }
+  .times li:last-child { border-bottom: none; }
+  .times .t { font-variant-numeric: tabular-nums; font-weight: 700; min-width: 120px; }
+  .times .work .t { color: var(--accent); }
+
+  ul.rules { margin: 0; padding-left: 20px; }
+  ul.rules li { margin: 6px 0; }
+
+  .source {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 12px 0 0;
+  }
+
+  .note {
+    border-left: 4px solid var(--accent);
+    background: var(--accent-soft);
+    padding: 12px 16px;
+    border-radius: 0 8px 8px 0;
+    margin-top: 16px;
+  }
+
+  dl.contact { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0; }
+  dl.contact dt { color: var(--muted); }
+  dl.contact dd { margin: 0; font-weight: 600; }
+  .empty { color: var(--empty); }
+
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <p class="company">うさみみ建設</p>
+    <h1>Panduan untuk Karyawan Baru</h1>
+    <p class="lead">Selamat bergabung. Halaman ini menjelaskan hal-hal dasar yang perlu Anda ketahui di minggu pertama, baik Anda pekerja asing maupun bukan.</p>
+    <div class="photo" aria-label="Tempat foto (belum ada)">□</div>
+    <nav class="keys" aria-label="Langsung ke bagian">
+      <a href="#jam-kerja">Jam kerja</a>
+      <a href="#peraturan">Peraturan perusahaan</a>
+      <a href="#budaya">Budaya kantor</a>
+    </nav>
+  </header>
+
+  <section id="jam-kerja">
+    <h2>Jam kerja <span class="jp">勤務時間</span></h2>
+    <div class="card">
+      <ul class="times">
+        <li class="work"><span class="t">08:00 – 17:00</span><span>Jam kerja</span></li>
+        <li><span class="t">10:00 – 10:30</span><span>Istirahat pagi</span></li>
+        <li><span class="t">12:00 – 13:00</span><span>Istirahat siang</span></li>
+        <li><span class="t">15:00 – 15:30</span><span>Istirahat sore</span></li>
+      </ul>
+      <p class="source">Sumber: peraturan kerja perusahaan (就業規則), dilihat 1 Januari 2026</p>
+    </div>
+  </section>
+
+  <section id="peraturan">
+    <h2>Peraturan perusahaan <span class="jp">会社のきまり</span></h2>
+
+    <h3>Sebelum jam kerja</h3>
+    <div class="card">
+      <p style="margin:0">Datanglah <strong>10 menit lebih awal</strong> untuk persiapan sebelum jam kerja dimulai.</p>
+      <p class="source">Sumber: peraturan kerja perusahaan (就業規則), dilihat 1 Januari 2026</p>
+    </div>
+
+    <h3>Pakaian dan sepatu</h3>
+    <div class="card">
+      <ul class="rules">
+        <li>Pakai <strong>seragam yang disediakan</strong> perusahaan.</li>
+        <li>Di area kantor boleh memakai sepatu biasa, asal tidak mencolok dan sesuai jenis pekerjaan.</li>
+        <li>Saat kunjungan ke lokasi proyek, <strong>wajib memakai sepatu safety</strong>.</li>
+      </ul>
+    </div>
+
+    <h3>Sikap di area kantor</h3>
+    <div class="card">
+      <p style="margin:0">Selalu jaga adab dan perilaku yang baik terhadap rekan kerja, atasan, dan tamu.</p>
+    </div>
+  </section>
+
+  <section id="budaya">
+    <h2>Budaya kantor <span class="jp">職場の習慣</span></h2>
+
+    <h3>Salam pagi (朝礼)</h3>
+    <div class="card">
+      <p style="margin:0 0 8px">Setiap hari mulai <strong>jam 08:00, selama 10 menit</strong>. Isinya:</p>
+      <ul class="rules">
+        <li>Pengumuman</li>
+        <li>Cek keselamatan</li>
+        <li>Menyapa bersama</li>
+      </ul>
+      <p class="source">Sumber: peraturan kerja perusahaan (就業規則), dilihat 1 Januari 2026</p>
+    </div>
+
+    <h3>報連相 (hō-ren-sō)</h3>
+    <div class="card">
+      <ul class="rules">
+        <li><strong>報告 (hōkoku) – Lapor:</strong> sampaikan hasil dan perkembangan pekerjaan kepada atasan.</li>
+        <li><strong>連絡 (renraku) – Kabari:</strong> bagikan informasi yang perlu diketahui rekan kerja, misalnya perubahan jadwal.</li>
+        <li><strong>相談 (sōdan) – Konsultasi:</strong> kalau ragu atau ada masalah, tanyakan sebelum memutuskan sendiri.</li>
+      </ul>
+      <div class="note">Lapor lebih awal, walaupun hal kecil, lebih baik daripada terlambat.</div>
+    </div>
+
+    <h3>Cara memanggil atasan</h3>
+    <div class="card">
+      <p style="margin:0">Panggil dengan <strong>nama keluarga + jabatan</strong>. Contoh: 〇〇部長.</p>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak <span class="jp">お問い合わせ</span></h2>
+    <div class="card">
+      <p style="margin:0 0 12px">Kalau ada pertanyaan, hubungi loket berikut.</p>
+      <dl class="contact">
+        <dt>Loket</dt><dd>総務部</dd>
+        <dt>Telepon kantor</dt><dd class="empty">□</dd>
+        <dt>Email</dt><dd class="empty">□</dd>
+      </dl>
+    </div>
+  </section>
+
+  <footer>
+    うさみみ建設 · Panduan internal untuk karyawan baru
+  </footer>
+
+</div>
+</body>
+</html>
